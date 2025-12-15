@@ -9,10 +9,15 @@
 ### About Me
 
 🔹 **Journey:** Data Engineer → Data Science Engineer → ML Engineer
-🔹 **Currently:** Deep in AI/ML & AIOps — making systems smarter  
+
+🔹 **Currently:** Deep in AI/ML & AIOps — making systems smarter
+
 🔹 **Cloud Native:** Azure, AWS
+
 🔹 **Data Platforms:** Databricks, Fabric, Snowflake
-🔹 **Dream:** Building my own startup someday 🚀  
+
+🔹 **Dream:** Building my own startup someday 🚀
+
 🔹 **Off-hours:** Gaming & Anime enthusiast 🎮
 
 ---
